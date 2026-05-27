@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "..\\source\\repos\\ConsoleApp2\\ConsoleApp2.slnx",
+    "projects": [
+      "ConsoleApp2\\ConsoleApp2.csproj"
+    ]
+  }
+}
